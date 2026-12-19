@@ -1,13 +1,17 @@
 # RRL-DDEV
 
+**Robust Reinforcement Learning for Distributed-Drive Electric Vehicles Under Extreme Maneuvers**
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-RRL-DDEV explores reinforcement learning for vehicle control.
+## Evaluation
+
+We assess overall performance across a range of driving conditions.
 
 ## TODO
 
-- [x] Set up the repository and add the license.
-- [x] Document the repository structure and release plan.
+- [x] Outline the project scope.
+- [x] Summarize the evaluation approach.
 - [ ] Release the source code.
 - [ ] Publish environment setup instructions.
 - [ ] Share model checkpoints.
