@@ -4,6 +4,16 @@
 
 RRL-DDEV explores reinforcement learning for vehicle control.
 
+## TODO
+
+- [x] Set up the repository and add the license.
+- [x] Document the repository structure and release plan.
+- [ ] Release the source code.
+- [ ] Publish environment setup instructions.
+- [ ] Share model checkpoints.
+
+We plan to release these materials after publication.
+
 ## Repository Structure
 
 ```text
